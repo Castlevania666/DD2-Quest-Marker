@@ -1,0 +1,28 @@
+{
+  "release": "v2.5.0",
+  "title": "Quest Marker (Side Quest Map Markers) - Dragon's Dogma 2",
+  "author": "Castlevania666",
+  "generated_utc": "2026-12-25T20:46:09Z",
+  "file_count": 3,
+  "archive_file": "SideQuestMapMarkers_v2.5.0_Fluffy.zip",
+  "archive_bytes": 26099,
+  "archive_sha256": "7a3eed78249f797e89c9ad4093d7d55c51150d134591c9a14653d066f688a08f",
+  "composite_sha256": "4a9863290ef1e1300d3f385a880345c456b035430b237b5a55c1871a1d810e07",
+  "files": [
+    {
+      "path": "README.txt",
+      "bytes": 4451,
+      "sha256": "5a528904f0757bc6cbc3ed52f253e7aa7f1be1c040ff841a4c0a177269c0e9f9"
+    },
+    {
+      "path": "modinfo.ini",
+      "bytes": 238,
+      "sha256": "acf6771c0d126f8f618219f688bb894d0b6175ebed354dc1c4095fcf2c54023f"
+    },
+    {
+      "path": "reframework/autorun/SideQuestMapMarkers.lua",
+      "bytes": 101433,
+      "sha256": "133e79cf518b707f8b4c2bd5431770055f019abb10ebb9d69a7d6c5f64bbf617"
+    }
+  ]
+}
